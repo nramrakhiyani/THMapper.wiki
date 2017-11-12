@@ -1,6 +1,6 @@
-THMapper  
-Major Project  
-CSE474 - Information Retrieval and Extraction  
+**THMapper**  
+**Major Project**  
+**CSE474 - Information Retrieval and Extraction**
 
 Team Members:  
 Anuj Goyal (201501129),  
