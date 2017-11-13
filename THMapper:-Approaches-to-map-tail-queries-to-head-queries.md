@@ -14,6 +14,8 @@ Tail-Query to Head-Query Mapping for Search Engines One of the biggest challenge
 The goal of this project is to develop techniques to map tail queries to head queries, such that the performance of the search engine on such queries can be improved.
 
 Project Contributions:  
+Refer to the Project Report in the repo at https://github.com/nramrakhiyani/THMapper for detailed understanding of the project. The following is a brief overview of the contributions.  
+
 1) Creation of a Tail Query to Head Query mapping dataset  
 The AOL queries dataset (available at http://jeffhuang.com/search_query_logs.html) is used for creating the query pairs. In this dataset, we have a list of queries followed by user clicked link, rank of the link clicked and timestamp for every query. Queries in the dataset with frequency greater than 150 times are considered as Head queries and similarly, queries with frequency less than 5 are considered as Tail queries. One of the baseline approaches has these figures as 199 and 2 respectively. But on careful observation of the query log we find 150 and 5 as better thresholds.
 
